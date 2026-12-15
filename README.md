@@ -2,7 +2,7 @@
 
 **Uncertainty, selective prediction and conformal prediction on real clinical data**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lidaprogramer/clinical-ai-uncertainty/blob/main/day15_uncertainty_selective_prediction.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lidaprogramer/clinical-ai-uncertainty)
 
 A hands-on Python notebook about one practical question in clinical AI validation: which cases should a model decide on its own, and which should it hand back to a clinician?
 
